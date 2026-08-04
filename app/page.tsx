@@ -488,6 +488,28 @@ export default function Page() {
 
   return (
     <main className="min-h-screen w-full overflow-x-hidden bg-[#F7F7F2] dark:bg-[#121212] text-[#111] dark:text-[#F4F4F0] selection:bg-[#111] selection:text-[#F7F7F2] dark:selection:bg-[#F4F4F0] dark:selection:text-[#121212] transition-colors">
+      {/* Top Sticky Disclaimer Banner */}
+      <div className="sticky top-0 z-[100] w-full bg-[#111] dark:bg-[#F4F4F0] text-[#F7F7F2] dark:text-[#121212] border-b border-black dark:border-white/10 px-4 py-2 font-mono text-[9px] sm:text-[10px] md:text-xs leading-relaxed tracking-wider shadow-md">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center sm:items-start justify-center gap-2">
+          <span className="shrink-0 bg-[#C85A41] text-white text-[8px] sm:text-[9px] px-1.5 py-0.5 font-bold uppercase tracking-widest rounded-sm self-center sm:self-start">
+            Disclaimer
+          </span>
+          <span className="text-center sm:text-left">
+            This platform is a standalone drive and is <strong className="font-bold underline decoration-dotted underline-offset-2 decoration-[#C85A41]">not approved or affiliated by NIT Jalandhar</strong>. 
+            All products must be used in adherence to the{" "}
+            <a
+              href="https://nitj.ac.in/files/1719227188415-Prospectus%202024-2025.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline font-bold text-[#C85A41] hover:opacity-85 transition-opacity"
+            >
+              NITJ IT Infrastructure usage policy (Prospectus 2024-2025, Page 132)
+            </a>. 
+            All risks apply to users until we try to sort things with the institute.
+          </span>
+        </div>
+      </div>
+
       {/* Document Header */}
       <header className="border-b border-black/15 dark:border-white/15">
         <div className="grid grid-cols-12 items-stretch">
@@ -1592,6 +1614,28 @@ export default function Page() {
           </div>
         </div>
       </footer>
+
+      {/* Bottom Disclaimer Banner */}
+      <div className="w-full border-t border-black/15 dark:border-white/15 bg-black/[0.02] dark:bg-white/[0.02] px-4 py-8 font-mono text-[9px] sm:text-[10px] md:text-xs leading-relaxed tracking-wider text-center">
+        <div className="max-w-3xl mx-auto flex flex-col items-center gap-3">
+          <span className="bg-[#C85A41] text-white text-[8px] sm:text-[9px] px-2 py-0.5 font-bold uppercase tracking-widest rounded-sm">
+            Affiliation Notice &amp; Disclaimer
+          </span>
+          <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl">
+            This platform is a standalone drive and is <strong className="text-[#111] dark:text-[#F4F4F0] font-bold">not approved, endorsed, or affiliated by NIT Jalandhar</strong>. 
+            All products and services must be used in strict adherence to the{" "}
+            <a
+              href="https://nitj.ac.in/files/1719227188415-Prospectus%202024-2025.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline font-bold text-[#C85A41] hover:underline transition-all"
+            >
+              NITJ IT Infrastructure usage policy (Prospectus 2024-2025, Page 132)
+            </a>. 
+            All risks apply entirely to the users until we resolve and formalize agreements with the institute.
+          </p>
+        </div>
+      </div>
     </main>
   );
 }
